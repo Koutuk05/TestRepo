@@ -2,7 +2,7 @@
 # Scenario:
 You need to build a system that processes a large CSV file containing 100,000 customer records. The system should:
 
-Create a REST POST API endpoint that accepts customer data and processes it
+Create a REST POST API endpoint that accepts customer data and processes it  
 
 Read the CSV file and make API calls for each record
 
